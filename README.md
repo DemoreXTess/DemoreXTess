@@ -25,7 +25,7 @@ I am a **Senior Web3 Security Researcher and Smart Contract Auditor** affiliated
 My work focuses on uncovering critical economic, architectural, and invariant breaking vulnerabilities in complex DeFi and infrastructure protocols—including lending markets, AMMs, ERC-4626 vaults, CDP/stablecoins, cross-chain bridges, and oracle systems. Beyond auditing, I also serve as a **Lead Judge** on Sherlock contests, triaging high-severity findings and ensuring rigorous protocol security standards.
 
 * **$200,000+ in Web3 security earnings** across private, collaborative, and competitive engagements
-* **Top 5 placements in 30+ competitive audit contests** across Sherlock, Code4rena, CodeHawks, and Cantina
+* **Top 5 placements in 20+ competitive audit contests** across Sherlock, Code4rena, CodeHawks, and Cantina
 * **55+ collaborative & private security reviews** for Tier-1 DeFi protocols and L1/L2 networks
 * **Multi-ecosystem coverage:** Solidity (EVM), Rust (Solana, Stellar Soroban, Polkadot), Go, Python, and Daml (Canton)
 
