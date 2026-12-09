@@ -22,7 +22,7 @@ contract DemoreXTess is SeniorSecurityResearcher {
 
 I am a **Senior Web3 Security Researcher and Smart Contract Auditor** affiliated with **Sherlock** and **Pashov Audit Group**, with **$100,000+ in total earnings** across private security reviews, collaborative audits, competitive contests, and bug bounties.
 
-My work focuses on uncovering critical economic, architectural, and invariant breaking vulnerabilities in complex DeFi and infrastructure protocols—including lending markets, AMMs, ERC-4626 vaults, CDP/stablecoins, cross-chain bridges, and oracle systems. Beyond auditing, I also serve as a **Lead Judge** on Sherlock contests, triaging high-severity findings and ensuring rigorous protocol security standards.
+My work focuses on uncovering critical economic, architectural, and invariant breaking vulnerabilities in complex DeFi and infrastructure protocols including lending markets, AMMs, ERC-4626 vaults, CDP/stablecoins, cross-chain bridges, and oracle systems. Beyond auditing, I also serve as a **Lead Judge** on Sherlock contests, triaging high-severity findings and ensuring rigorous protocol security standards.
 
 * **$100,000+ in Web3 security earnings** across private, collaborative, and competitive engagements
 * **Top 5 placements in 20+ competitive audit contests** across Sherlock, Code4rena, CodeHawks, and Cantina
