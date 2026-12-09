@@ -101,7 +101,7 @@ My work focuses on uncovering critical economic, architectural, and invariant br
 | :--- | :--- | :--- | :--- | :--- |
 | **Jul 2026** | **Tare** | Sherlock | #4 | Not available |
 | **Apr 2026** | **K2** | Code4rena | #37 | 1 High · 1 Medium (2 total) |
-| **Jan 2026** | **Flying Tulip** | Sherlock | - | Not available |
+| **Jan 2026** | **Flying Tulip** | Sherlock | #3 | Not available |
 | **Oct 2025** | **Centrifuge Protocol V3.1** | Sherlock | #9 | 2 Medium (2 total) |
 | **Jul 2025** | **Mellow Flexible Vaults** | Sherlock | **Lead Judge** | Contest Judging |
 | **May 2025** | **Usual (ETH0)** | Sherlock | **#1** | 1 Medium (1 total) |
