@@ -99,34 +99,26 @@ My work focuses on uncovering critical economic, architectural, and invariant br
 
 | Date | Protocol | Platform | Placement / Role | Findings |
 | :--- | :--- | :--- | :--- | :--- |
-| **Jul 2026** | **Tare** | Sherlock | #4 | Not available |
-| **Apr 2026** | **K2** | Code4rena | #37 | 1 High · 1 Medium (2 total) |
-| **Jan 2026** | **Flying Tulip** | Sherlock | #3 | Not available |
-| **Oct 2025** | **Centrifuge Protocol V3.1** | Sherlock | #9 | 2 Medium (2 total) |
-| **Jul 2025** | **Mellow Flexible Vaults** | Sherlock | **Lead Judge** | Contest Judging |
 | **May 2025** | **Usual (ETH0)** | Sherlock | **#1** | 1 Medium (1 total) |
-| **May 2025** | **LEND** | Sherlock | #41 | 2 High · 1 Medium (3 total) |
 | **Apr 2025** | **Burve** | Sherlock | **#1** | 6 total findings |
-| **Apr 2025** | **Kinetiq** | Code4rena | #4 | 2 Medium (2 total) |
-| **Feb 2025** | **Usual Labs** | Sherlock | #2 | Not available |
-| **Feb 2025** | **Yieldoor** | Sherlock | #22 | 1 High · 1 Medium (2 total) |
-| **Jan 2025** | **Peapods Finance** | Sherlock | #4 | 1 High · 8 Medium (9 total) |
-| **2025** | **Chiliz Chain** | Sherlock | #4 | Not available |
-| **2025** | **Extra Finance** | Sherlock | #5 | Not available |
-| **2025** | **RuneMine** | Sherlock | #6 | Not available |
-| **2025** | **Mystic** | Cantina | #32 | 7 total findings |
-| **Dec 2024** | **Idle Finance Credit Vaults** | Sherlock | #5 | Not available |
 | **Nov 2024** | **vVv Launchpad** | Sherlock | **#1** | 1 High (1 total) |
-| **Oct 2024** | **Ethos Network Social Contracts** | Sherlock | #6 | 1 Medium (1 total) |
+| **Feb 2025** | **Usual Labs** | Sherlock | **#2** | Not available |
+| **Jan 2026** | **Flying Tulip** | Sherlock | **#3** | Not available |
+| **Mar 2025** | **Reserve** | Cantina | #4 | 4 Medium |
+| **Jul 2026** | **Tare** | Sherlock | #4 | Not available |
+| **Apr 2025** | **Kinetiq** | Code4rena | #4 | 2 Medium (2 total) |
+| **Jan 2025** | **Peapods Finance** | Sherlock | #4 | 1 High · 8 Medium (9 total) |
+| **Jan 2025** | **Beraborrow** | Sherlock | #4 | Not available |
+| **2025** | **Chiliz Chain** | Sherlock | #4 | Not available |
 | **Oct 2024** | **Kleidi** | Code4rena | #4 | 2 Medium (2 total) |
-| **Sep 2024** | **Boost Core Incentive Protocol** | Sherlock | #21 | 1 High · 1 Medium (2 total) |
-| **Sep 2024** | **Predict.fun** | Sherlock | - | Not available |
-| **Aug 2024** | **Sentiment V2** | Sherlock | #14 | 7 total findings |
-| **Aug 2024** | **Winnables Raffles** | Sherlock | #5 | 2 High · 1 Medium (3 total) |
-| **Jul 2024** | **Munchables** | Code4rena | #22 | 1 High · 1 Medium (2 total) |
-| **Jun 2024** | **MagicSea** | Sherlock | #62 | 2 Medium (2 total) |
 | **Jun 2024** | **eBTC Zap Router** | Sherlock | #4 | 1 total finding |
-| **Apr 2024** | **NOYA** | Code4rena | - | 2 total findings |
+| **2025** | **Extra Finance** | Sherlock | #5 | Not available |
+| **Dec 2024** | **Idle Finance Credit Vaults** | Sherlock | #5 | Not available |
+| **Aug 2024** | **Winnables Raffles** | Sherlock | #5 | 2 High · 1 Medium (3 total) |
+| **2025** | **RuneMine** | Sherlock | #6 | Not available |
+| **Jul 2024** | **Biconomy: Nexus** | Codehawks | #6 | 1 Low |
+| **Oct 2024** | **Ethos Network Social Contracts** | Sherlock | #6 | 1 Medium (1 total) |
+| **Oct 2025** | **Centrifuge Protocol V3.1** | Sherlock | #9 | 2 Medium (2 total) |
 
 > Full live-synced audit history and verified reports: **[audits.sherlock.xyz/watson/TessKimy](https://audits.sherlock.xyz/watson/TessKimy)**
 
