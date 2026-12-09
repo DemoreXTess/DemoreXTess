@@ -106,9 +106,9 @@ My work focuses on uncovering critical economic, architectural, and invariant br
 | **Jul 2025** | **Mellow Flexible Vaults** | Sherlock | **Lead Judge** | Contest Judging |
 | **May 2025** | **Usual (ETH0)** | Sherlock | **#1** | 1 Medium (1 total) |
 | **May 2025** | **LEND** | Sherlock | #41 | 2 High · 1 Medium (3 total) |
-| **Apr 2025** | **Burve** | Sherlock | - | 6 total findings |
+| **Apr 2025** | **Burve** | Sherlock | **#1** | 6 total findings |
 | **Apr 2025** | **Kinetiq** | Code4rena | #4 | 2 Medium (2 total) |
-| **Feb 2025** | **Usual Labs** | Sherlock | - | Not available |
+| **Feb 2025** | **Usual Labs** | Sherlock | #4 | Not available |
 | **Feb 2025** | **Yieldoor** | Sherlock | #22 | 1 High · 1 Medium (2 total) |
 | **Jan 2025** | **Peapods Finance** | Sherlock | #4 | 1 High · 8 Medium (9 total) |
 | **2025** | **Chiliz Chain** | Sherlock | #4 | Not available |
@@ -125,7 +125,7 @@ My work focuses on uncovering critical economic, architectural, and invariant br
 | **Aug 2024** | **Winnables Raffles** | Sherlock | #5 | 2 High · 1 Medium (3 total) |
 | **Jul 2024** | **Munchables** | Code4rena | #22 | 1 High · 1 Medium (2 total) |
 | **Jun 2024** | **MagicSea** | Sherlock | #62 | 2 Medium (2 total) |
-| **Jun 2024** | **eBTC Zap Router** | Sherlock | - | 1 total finding |
+| **Jun 2024** | **eBTC Zap Router** | Sherlock | #4 | 1 total finding |
 | **Apr 2024** | **NOYA** | Code4rena | - | 2 total findings |
 
 > Full live-synced audit history and verified reports: **[audits.sherlock.xyz/watson/TessKimy](https://audits.sherlock.xyz/watson/TessKimy)**
