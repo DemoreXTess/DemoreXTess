@@ -108,7 +108,7 @@ My work focuses on uncovering critical economic, architectural, and invariant br
 | **May 2025** | **LEND** | Sherlock | #41 | 2 High · 1 Medium (3 total) |
 | **Apr 2025** | **Burve** | Sherlock | **#1** | 6 total findings |
 | **Apr 2025** | **Kinetiq** | Code4rena | #4 | 2 Medium (2 total) |
-| **Feb 2025** | **Usual Labs** | Sherlock | #4 | Not available |
+| **Feb 2025** | **Usual Labs** | Sherlock | #2 | Not available |
 | **Feb 2025** | **Yieldoor** | Sherlock | #22 | 1 High · 1 Medium (2 total) |
 | **Jan 2025** | **Peapods Finance** | Sherlock | #4 | 1 High · 8 Medium (9 total) |
 | **2025** | **Chiliz Chain** | Sherlock | #4 | Not available |
