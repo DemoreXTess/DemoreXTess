@@ -104,6 +104,7 @@ My work focuses on uncovering critical economic, architectural, and invariant br
 | **Apr 2025** | **Burve** | Sherlock | **#1** | 6 total findings |
 | **Nov 2024** | **vVv Launchpad** | Sherlock | **#1** | 1 High (1 total) |
 | **Feb 2025** | **Usual Labs** | Sherlock | **#2** | Not available |
+| **Dec 2026** | **Uniswap** | Sherlock Audit Engine | **#3** | 1 Medium |
 | **Jan 2026** | **Flying Tulip** | Sherlock | **#3** | Not available |
 | **Mar 2025** | **Reserve** | Cantina | #4 | 4 Medium |
 | **Jul 2026** | **Tare** | Sherlock | #4 | Not available |
